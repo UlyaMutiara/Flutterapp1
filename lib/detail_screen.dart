@@ -1,4 +1,4 @@
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 
 class DetailScreen extends StatelessWidget {
   const DetailScreen({super.key});
@@ -7,7 +7,8 @@ class DetailScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
         body: SafeArea(
-            child: Column(
+            child: SingleChildScrollView(
+                child: Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: <Widget>[
         Image.asset('images/farm-house.jpg'),
@@ -85,6 +86,6 @@ class DetailScreen extends StatelessWidget {
           ),
         ),
       ],
-    )));
+    ))));
   }
 }
